@@ -1,5 +1,41 @@
 [
  {
+  "t": "Communcation Intern",
+  "c": "Boehringer Ingelheim - Communcation Intern",
+  "city": "İstanbul",
+  "f": "Diğer",
+  "m": "Ofis",
+  "s": "Youthall",
+  "u": "https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/",
+  "son": "15.01.2027",
+  "ilk_gorulme": "2026-12-16",
+  "d": 0
+ },
+ {
+  "t": "Medical Affairs Intern",
+  "c": "Boehringer Ingelheim - Medical Affairs Intern",
+  "city": "İstanbul",
+  "f": "Diğer",
+  "m": "Ofis",
+  "s": "Youthall",
+  "u": "https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/",
+  "son": "15.01.2027",
+  "ilk_gorulme": "2026-12-16",
+  "d": 0
+ },
+ {
+  "t": "Marketing Intern",
+  "c": "Boehringer Ingelheim - Marketing Intern",
+  "city": "İstanbul",
+  "f": "Diğer",
+  "m": "Ofis",
+  "s": "Youthall",
+  "u": "https://www.youthall.com/tr/boehringeringelheim/marketing-intern_62/",
+  "son": "15.01.2027",
+  "ilk_gorulme": "2026-12-16",
+  "d": 0
+ },
+ {
   "t": "Pazarlama Stajyeri",
   "c": "Youthall - Pazarlama Stajyeri",
   "city": "İstanbul",
@@ -44,18 +80,6 @@
   "s": "Youthall",
   "u": "https://www.youthall.com/tr/Commencis/future-commencer-summer-internship-program_51/",
   "son": "06.01.2027",
-  "ilk_gorulme": "2026-12-12",
-  "d": 4
- },
- {
-  "t": "Sefine Uzun Dönem Staj Programı",
-  "c": "Sefine Tersanesi - Sefine Uzun Dönem Staj Programı",
-  "city": "İstanbul",
-  "f": "Diğer",
-  "m": "Ofis",
-  "s": "Youthall",
-  "u": "https://www.youthall.com/tr/sefine/sefine-uzun-donem-staj-programi_5/",
-  "son": "01.01.2027",
   "ilk_gorulme": "2026-12-12",
   "d": 4
  },
