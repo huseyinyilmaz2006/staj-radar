@@ -1,5 +1,17 @@
 [
  {
+  "t": "KKB GENÇİZ 2027 Yaz Staj Programı",
+  "c": "Kredi Kayıt Bürosu - KKB GENÇİZ 2027 Yaz Staj Programı",
+  "city": "İstanbul",
+  "f": "Diğer",
+  "m": "Ofis",
+  "s": "Youthall",
+  "u": "https://www.youthall.com/tr/kredikayitburosu/kkb-genciz-2027-yaz-staj-programi_2/",
+  "son": "30.01.2027",
+  "ilk_gorulme": "2026-12-31",
+  "d": 0
+ },
+ {
   "t": "Stajyer",
   "c": "Digivisor Growth Agency - Stajyer",
   "city": "Antalya",
@@ -9,7 +21,7 @@
   "u": "https://www.youthall.com/tr/digivisor/stajyer_1/",
   "son": "12.01.2027",
   "ilk_gorulme": "2026-12-30",
-  "d": 0
+  "d": 1
  },
  {
   "t": "Pet Unit Marketing Intern",
@@ -21,7 +33,7 @@
   "u": "https://www.youthall.com/tr/boehringeringelheim/pet-unit-marketing-intern_65/",
   "son": "22.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "İnsan Kaynakları Stajyeri (Kısa Dönem)",
@@ -33,7 +45,7 @@
   "u": "https://www.youthall.com/tr/Shell/insan-kaynaklari-stajyeri-kisa-donem_1351/",
   "son": "24.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Sales - Marketing Intern",
@@ -45,7 +57,7 @@
   "u": "https://www.youthall.com/en/efturkey/sales-marketing-intern_6/",
   "son": "20.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Drive4Sales - CCI Field Sales Discovery & Development…",
@@ -57,7 +69,7 @@
   "u": "https://www.youthall.com/en/cocacolaicecek/drive4sales-cci-field-sales-discovery-development-program_21/",
   "son": "17.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Communcation Intern",
@@ -69,7 +81,7 @@
   "u": "https://www.youthall.com/tr/boehringeringelheim/communcation-intern_64/",
   "son": "15.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Medical Affairs Intern",
@@ -81,7 +93,7 @@
   "u": "https://www.youthall.com/tr/boehringeringelheim/medical-affairs-intern_63/",
   "son": "15.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Marketing Intern",
@@ -93,7 +105,7 @@
   "u": "https://www.youthall.com/tr/boehringeringelheim/marketing-intern_62/",
   "son": "15.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Pazarlama Stajyeri",
@@ -105,7 +117,7 @@
   "u": "https://www.youthall.com/tr/Youthall/pazarlama-stajyeri_159/",
   "son": "31.12.2026",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Future Commencer Summer Internship Program / Design",
@@ -117,7 +129,7 @@
   "u": "https://www.youthall.com/en/Commencis/future-commencer-summer-internship-program-design_52/",
   "son": "02.04.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Future Commencer Summer Internship Program",
@@ -129,7 +141,7 @@
   "u": "https://www.youthall.com/tr/Commencis/future-commencer-summer-internship-program_51/",
   "son": "02.04.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "GENÇimko Bahar Dönemi Staj Programı",
@@ -141,7 +153,7 @@
   "u": "https://www.youthall.com/tr/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
   "son": "31.12.2026",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Kariyere Erken Rezervasyon!",
@@ -153,7 +165,7 @@
   "u": "https://www.youthall.com/tr/etstur/kariyere-erken-rezervasyon_15/",
   "son": "04.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Video & AI Content Creator Intern",
@@ -165,7 +177,7 @@
   "u": "https://www.youthall.com/en/heloland/video-ai-content-creator-intern_20/",
   "son": "31.12.2026",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Career Dojo Long Term Internship Programme",
@@ -177,7 +189,7 @@
   "u": "https://www.youthall.com/en/toyotaboshoku/career-dojo-long-term-internship-programme_2/",
   "son": "09.01.2027",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Commencis Cloud Camp 2027",
@@ -189,7 +201,7 @@
   "u": "https://www.youthall.com/en/Commencis/commencis-cloud-camp-2027_50/",
   "son": "31.12.2026",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "Step Up Inclusive (Engelli Bireylere Özel)",
@@ -201,7 +213,7 @@
   "u": "https://www.youthall.com/tr/Henkel/step-up-inclusive-engelli-bireylere-ozel_28/",
   "son": "31.12.2026",
   "ilk_gorulme": "2026-12-28",
-  "d": 2
+  "d": 3
  },
  {
   "t": "00:58 Anlatsın.com Mercedes-Benz Türk uzun dönem staj programı PEP'i neden tercih ettin?",
@@ -212,7 +224,7 @@
   "s": "Kariyer sayfası",
   "u": "https://www.anlatsin.com/cevap/720",
   "ilk_gorulme": "2026-12-18",
-  "d": 12
+  "d": 13
  },
  {
   "t": "People Experience and Development Intern",
@@ -223,6 +235,6 @@
   "s": "Lever API",
   "u": "https://jobs.lever.co/insiderone/f4056661-9825-4709-9457-65d1071afe4e",
   "ilk_gorulme": "2026-12-08",
-  "d": 22
+  "d": 23
  }
 ]
